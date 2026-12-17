@@ -41,7 +41,6 @@ jobs:
           - fedora-42
           - fedora-43
           - fedora-missing-deps
-          - ubuntu-22.04
           - lint
           - mypy
 

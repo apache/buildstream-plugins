@@ -52,7 +52,6 @@ setup(
         "License :: OSI Approved :: Apache Software License",
         "Operating System :: POSIX",
         "Programming Language :: Python :: 3",
-        "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
@@ -97,7 +96,6 @@ setup(
         ],
     },
     extras_require={
-        "cargo": ['tomli; python_version < "3.11"'],
         "docker": ["requests"],
     },
     zip_safe=False,

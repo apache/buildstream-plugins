@@ -1,8 +1,5 @@
 # The dependencies listed here are necessary for specifc plugins, but
 # aren't required for buildstream-plugins to be installed.
 
-# Cargo source
-tomli
-
 # Docker source
 requests
